@@ -1,0 +1,15 @@
+component: nextjs-tencent
+name: rag-tencent
+
+inputs:
+  region: ap-guangzhou
+  runtime: Nodejs20.15
+  memorySize: 512
+  timeout: 30
+  publicAccess: true
+  environment:
+    variables:
+      DATABASE_URL:postgresql://neondb_owner:npg_EsKgm0lCW1QN@ep-super-shadow-adi2un5h-pooler.c-2.us-east-1.aws.neon.tech/neondb?sslmode=require
+      DASHSCOPE_API_KEY:sk-f25de7bf238942918a50e678854629c0
+      UPSTASH_REDIS_REST_URL:https://great-javelin-36719.upstash.io
+      UPSTASH_REDIS_REST_TOKEN:AY9vAAIncDEzMjkwY2FlZTQzZWY0OWEyYTg4ZmI0NWU5NWMwY2Y3N3AxMzY3MTk
